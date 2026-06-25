@@ -1,0 +1,17 @@
+.mainBlock {
+    width: 170px;
+    border-style: dotted;
+    border-radius: 20px;
+    background-color: var(--post-back-color);
+    box-shadow: 10px 10px var(--post-shadow-color);
+    padding: 8px;
+}
+
+.content {
+    display: flex
+
+}
+.links {
+    display: flex;
+    flex-direction: column;
+}
