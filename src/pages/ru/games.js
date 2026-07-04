@@ -35,7 +35,7 @@ export default function GamesPage({data, location}){
 
 export const query = graphql`
 query{
-    allMarkdownRemark (filter: {frontmatter: {type: {eq: "game"}, lang: {eq: "ru"}}}) {
+    allMarkdownRemark (sort: {frontmatter: { title: DESC}}, filter: {frontmatter: {type: {eq: "game"}, lang: {eq: "ru"}}}) {
     edges {
       node {
       id

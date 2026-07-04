@@ -21,7 +21,7 @@ return (<div className = {mainBlock}>
 }
 
 {(lang === "ru") ? <Link to = {location.pathname.replace('ru/', '')}> eng </Link> : 'eng'}
-{false && true}
+
 </div>)
     
 }
