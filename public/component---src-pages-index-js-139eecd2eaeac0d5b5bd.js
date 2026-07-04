@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkk12t12=self.webpackChunkk12t12||[]).push([[293],{9639:function(e,t,n){n.r(t),n.d(t,{Head:function(){return u},default:function(){return r}});var l=n(6540),a=n(9261);function r(e){let{data:t,location:n}=e;return l.createElement("div",null,l.createElement(a.A,{location:n},l.createElement("div",{dangerouslySetInnerHTML:{__html:t.markdownRemark.html}})))}const u=()=>l.createElement("title",null,"Home Page")}}]);
+//# sourceMappingURL=component---src-pages-index-js-139eecd2eaeac0d5b5bd.js.map

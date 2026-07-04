@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkk12t12=self.webpackChunkk12t12||[]).push([[455],{2453:function(e,t,n){n.r(t),n.d(t,{Head:function(){return u},default:function(){return a}});var l=n(6540),r=n(9261);function a(e){let{data:t,location:n}=e;return l.createElement("div",null,l.createElement(r.A,{lang:"ru",location:n},l.createElement("div",{dangerouslySetInnerHTML:{__html:t.markdownRemark.html}})))}const u=()=>l.createElement("title",null,"дом страниц")}}]);
+//# sourceMappingURL=component---src-pages-ru-index-js-cc3aea8af461f64b080b.js.map
